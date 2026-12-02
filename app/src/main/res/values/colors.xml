@@ -1,0 +1,11 @@
+<resources>
+    <color name="background">#F3F5F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#17212B</color>
+    <color name="text_secondary">#586574</color>
+    <color name="green">#168447</color>
+    <color name="yellow">#F2C230</color>
+    <color name="orange">#E58A20</color>
+    <color name="red">#C62828</color>
+    <color name="blue">#1769AA</color>
+</resources>

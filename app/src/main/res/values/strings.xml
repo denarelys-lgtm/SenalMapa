@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SeñalMapa</string>
+    <string name="waiting_signal">Esperando mediciones de señal…</string>
+    <string name="telemetry_waiting">Inicia el rastreo para registrar cobertura celular y GPS.</string>
+    <string name="stats_waiting">Sin estadísticas todavía.</string>
+    <string name="start_tracking">Iniciar rastreo</string>
+    <string name="stop_tracking">Detener</string>
+    <string name="center_location">Mi ubicación</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="export_json">Exportar JSON</string>
+    <string name="clear_history">Borrar historial</string>
+    <string name="notification_channel_name">Rastreo de cobertura</string>
+    <string name="notification_channel_description">Notificación persistente durante el registro GPS.</string>
+    <string name="notification_title">SeñalMapa está registrando</string>
+    <string name="notification_text">Midiendo ubicación y cobertura celular.</string>
+</resources>

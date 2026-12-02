@@ -1,0 +1,4 @@
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
+-keep class androidx.room.** { *; }
+-keep class org.osmdroid.** { *; }
+-keep class kotlin.Metadata { *; }

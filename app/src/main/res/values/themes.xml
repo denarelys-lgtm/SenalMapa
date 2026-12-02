@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.SenalMapa" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorPrimaryVariant">@color/blue</item>
+        <item name="colorSecondary">@color/green</item>
+        <item name="android:statusBarColor">@color/blue</item>
+        <item name="android:navigationBarColor">@color/text_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
